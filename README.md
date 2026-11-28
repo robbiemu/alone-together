@@ -1,8 +1,8 @@
 # Alone Together
 
-Alone Together helps you turn the things you save on social media into notes you can use in your own work. Start with the posts you’ve already bookmarked. Keep what matters, connect it to what you’re working on, and decide what you’d like to share back. The plan is to make it possible to turn a few of those stories into a small podcast for yourself or people you know.
+Alone Together helps you turn the things you save on social media into notes you can use in your own work. Start with the posts you’ve already bookmarked. Keep what matters, connect it to what you’re working on, and turn a few of those stories into a small podcast for yourself or people you choose.
 
-Each person runs their own workflow, keeps their own material, and decides what to share. The starter includes one reusable skill for X bookmarks. The podcast workflow, feed tools, and optional directory of independently hosted shows are on the [roadmap](ROADMAP.md).
+Each person runs their own workflow, keeps their own material, and decides what to share. The starter includes skills for bookmark import and podcast production. Feed tooling and an optional directory of independently hosted shows are on the [roadmap](ROADMAP.md).
 
 ## Turn X bookmarks into Obsidian notes
 
@@ -13,9 +13,17 @@ The skill can leave your bookmarks in place throughout. Removing one requires se
 ## Try one bookmark
 
 1. Copy the entire [`x-bookmarks-to-obsidian` folder](skills/x-bookmarks-to-obsidian/) into `.agents/skills/` in a private Codex workspace. Keep the `references/` folder with it. If you already have a personal skill with the same name, select the workspace copy in the skill picker. [Codex skill discovery](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
-2. Copy the [workflow profile example](skills/x-bookmarks-to-obsidian/references/workflow.example.md) to a private file outside this checkout. Fill in the X account, vault root, and ledger path you want to use. Give Codex access to those locations and to an independent editor before processing. Keep credentials in the authorized tool’s credential store.
-3. In a Codex chat for that workspace, type `$` and select `x-bookmarks-to-obsidian`. Ask `Preview one X bookmark using the workflow profile at <private file path>.` Preview only reads. For a one-item pilot that saves a note, ask to process one with the same profile and leave it bookmarked.
+2. Give the intended X account and vault settings inline, or copy the [optional bookmark profile](skills/x-bookmarks-to-obsidian/references/workflow.example.md) to a private file outside this checkout. Keep credentials in the authorized tool’s credential store.
+3. In a Codex chat for that workspace, type `$` and select `x-bookmarks-to-obsidian`. Ask for a one-bookmark preview and authorize the intended read transport. If using a profile, say `Use the private profile at <path> for this run.` Preview only reads. For a pilot that saves a note, ask to process one item with an authorized editor and leave it bookmarked.
 
 A manual run can use a supported, signed-in browser you permit for that run, or an official API connection you’ve configured and authorized. For a browser on your personal desktop that can take focus, name or confirm the browser for that invocation. An unattended run requires the official X API, with separate authorization for the account, access scope, and any spending. [X Bookmarks API](https://docs.x.com/x-api/posts/bookmarks/introduction)
 
-Keep your profile, vault, retrieval ledger, source material, and any future episode files outside this checkout.
+## Make a local podcast pilot
+
+Copy the entire [bookmarks-to-podcast folder](skills/bookmarks-to-podcast/) into `.agents/skills/` in your private workspace. Select `$bookmarks-to-podcast` and ask “Make a local MP3 from one or two stories in this verified import. Use the independent editor for the script and give me the audio and source notes.” Supply the import privately, or ask “Use the verified bookmark imports from <date> in my designated ledger.” You can also supply notes and their sources yourself.
+
+For repeat runs, you can designate a private copy of the [optional podcast profile](skills/bookmarks-to-podcast/references/workflow.example.md). No profile is needed for the inline example. Either way, the current request overrides saved preferences, which never grant account access or publication permission.
+
+The [podcast skill](skills/bookmarks-to-podcast/SKILL.md) takes the episode through editing, local narration and a listen-check. You can separately ask for a staged RSS release with artwork, credits and a transcript. Publishing requires approval for the final cut, host and audience.
+
+Keep your profile, vault, retrieval ledger, source material, and episode files outside this checkout.

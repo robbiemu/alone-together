@@ -1,6 +1,6 @@
 # Example private workflow profile
 
-Copy this file to a private location outside the toolkit checkout. Fill in the required paths and account for your own use. Tell the skill where to read the copy. Use your client’s credential store for secrets and keep this profile free of tokens, passwords, browser session data, or standing write approval.
+This profile is optional. Supply settings inline, or copy this example to a private location outside the toolkit checkout and designate that copy for a run. The request takes precedence over saved values without editing the profile. Use your client’s credential store for secrets and keep this profile free of tokens, passwords, browser session data, or standing write approval.
 
 ## Required
 
