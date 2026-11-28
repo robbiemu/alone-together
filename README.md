@@ -1,12 +1,10 @@
 # Alone Together
 
-Alone Together is my blog. I got the idea for the name from an Aevy TV video about loneliness. When the narrator mentioned someone with more than 700 Instagram followers who felt alone, my first thought was “Ha! I don’t have 700 followers.” [Lonely, but no one knows, 1:24](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=84s) · [The crowded-room example, 4:22](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=262s)
+[Alone Together](https://alone-together-podcast.latent-gainworks.workers.dev/public/feed.xml) is my podcast. I chose the name while thinking about how lonely you can feel in a crowd. A video on the subject mentioned someone with more than 700 Instagram followers who felt alone. My first thought was “Ha! I don’t have 700 followers.” [Lonely, but no one knows, 1:24](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=84s) · [The crowded-room example, 4:22](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=262s)
 
 This repository helps you turn the things you save on social media into notes you can use in your own work. Start with the posts you’ve already bookmarked. Keep what matters, connect it to what you’re working on, and turn a few of those stories into a small podcast for yourself or people you choose. If you want more of a presence online, it gives you something of your own to share.
 
 Each person runs their own workflow, keeps their own material, and decides what to share. The starter includes skills for bookmark import and podcast production.
-
-I’d also like to build an optional directory where contributors can open a pull request to list their own blog or public podcast feed. The podcast directory and feed tooling are on the [roadmap](ROADMAP.md).
 
 For a future trial in Claude Code or Hermes Agent, see the [runtime portability guide](docs/runtime-portability.md).
 
@@ -35,3 +33,9 @@ The [podcast skill](skills/bookmarks-to-podcast/SKILL.md) takes the episode thro
 To keep episode history, choose an unsynced local folder outside Git and authorize its use. The [standard archive layout](skills/bookmarks-to-podcast/references/episode-history.md) preserves each approved cut's reviewed script and listener notes. A private index helps you revisit earlier questions and spot repeated openings. One-off episodes can proceed without an archive.
 
 Keep your profile, vault, retrieval ledger, source material, and episode files outside this checkout.
+
+## Share your podcast
+
+Started a podcast with the Alone Together toolkit and want to share it? Open a pull request to add your show’s name and public RSS link to the [podcast feed directory](contrib/feeds/README.md). Each creator hosts their own feed and audio.
+
+Feed checks and a browsable index are on the [roadmap](ROADMAP.md#3-add-the-shared-directory-and-release-tooling).
