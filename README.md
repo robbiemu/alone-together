@@ -1,8 +1,14 @@
 # Alone Together
 
-Alone Together helps you turn the things you save on social media into notes you can use in your own work. Start with the posts you’ve already bookmarked. Keep what matters, connect it to what you’re working on, and turn a few of those stories into a small podcast for yourself or people you choose.
+Alone Together is my blog. I got the idea for the name from an Aevy TV video about loneliness. When the narrator mentioned someone with more than 700 Instagram followers who felt alone, my first thought was “Ha! I don’t have 700 followers.” [Lonely, but no one knows, 1:24](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=84s) · [The crowded-room example, 4:22](https://www.youtube.com/watch?v=Kvw6NrLHfRc&t=262s)
 
-Each person runs their own workflow, keeps their own material, and decides what to share. The starter includes skills for bookmark import and podcast production. Feed tooling and an optional directory of independently hosted shows are on the [roadmap](ROADMAP.md).
+This repository helps you turn the things you save on social media into notes you can use in your own work. Start with the posts you’ve already bookmarked. Keep what matters, connect it to what you’re working on, and turn a few of those stories into a small podcast for yourself or people you choose. If you want more of a presence online, it gives you something of your own to share.
+
+Each person runs their own workflow, keeps their own material, and decides what to share. The starter includes skills for bookmark import and podcast production.
+
+I’d also like to build an optional directory where contributors can open a pull request to list their own blog or public podcast feed. The podcast directory and feed tooling are on the [roadmap](ROADMAP.md).
+
+For a future trial in Claude Code or Hermes Agent, see the [runtime portability guide](docs/runtime-portability.md).
 
 ## Turn X bookmarks into Obsidian notes
 
