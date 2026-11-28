@@ -1,0 +1,21 @@
+.DS_Store
+.env
+.env.*
+workflow.local.md
+.obsidian/
+
+# Keep locally generated audio and downloaded model weights out of Git.
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.opus
+*.aac
+*.aiff
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.gguf
+*.ckpt
