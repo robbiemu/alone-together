@@ -26,4 +26,6 @@ For repeat runs, you can designate a private copy of the [optional podcast profi
 
 The [podcast skill](skills/bookmarks-to-podcast/SKILL.md) takes the episode through editing, local narration and a listen-check. You can separately ask for a staged RSS release with artwork, credits and a transcript. Publishing requires approval for the final cut, host and audience.
 
+To keep episode history, choose an unsynced local folder outside Git and authorize its use. The [standard archive layout](skills/bookmarks-to-podcast/references/episode-history.md) preserves each approved cut's reviewed script and listener notes. A private index helps you revisit earlier questions and spot repeated openings. One-off episodes can proceed without an archive.
+
 Keep your profile, vault, retrieval ledger, source material, and episode files outside this checkout.

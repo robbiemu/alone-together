@@ -7,8 +7,9 @@ Use inline settings instead if you prefer. To reuse settings, copy this example 
 - Preferred input — `<bookmark ledger by date, selected verified batch, or supplied notes and sources>`
 - For ledger input — `<private vault root, ledger path, and IANA timezone for date selection, e.g. America/New_York>`
 - Draft destination — `<private directory>`
+- Optional episode history — `<user-chosen local, unsynced archive root outside Git, or none>`. Name or designate this profile and authorize the intended archive read or write for the run.
 - Audience and typical length — `<listeners and optional duration>`
-- Optional on-air identity — `<show title, approved public name and role, AI narration disclosure, optional short opener/sign-off and audience-appropriate link>`
+- Optional on-air preferences — `<show title, approved names and roles, disclosure, preferences for hooks, bookmark acknowledgments or sign-offs, and audience-appropriate link>`
 - Independent editor — `<editor preference and non-sensitive notes on what to review>`
 - Narration — `<local device, runtime/version, model/revision, named voice, license reference>`
 - Music and disclosure — `<cue preference and credits or disclosure to check>`
