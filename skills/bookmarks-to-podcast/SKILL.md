@@ -18,12 +18,14 @@ If the user designates a private local episode archive and authorizes its use fo
 ## Choose the finish line
 
 - **Local pilot.** Return a playable MP3, brief notes with direct sources, and the status of the listen-check. A new show can start here without a hosting account.
-- **Prepare a release.** Deliver the audio plus show art, credits, accessible notes and transcript, and a staged RSS feed. Use [feed and release checks](references/feed-and-release.md) for this and the next stage.
+- **Prepare a release.** Deliver the audio plus show art, credits, accessible notes and transcript, and a staged RSS feed. Use [feed and release checks](references/feed-and-release.md) for release packages, requested highlights and publication.
 - **Publish.** Obtain the owner's approval for the exact final cut, destination and audience. Upload within that scope, then test the listener path. Directory listing, sending invitations and monetization each require a separate choice.
 
 ## Choose what earns airtime
 
-Pick a few entries whose results or questions make sense together. Give the strongest story room. For a short pilot, one or two well-developed stories can carry five minutes. Use only evidence approved for the editor, and only details cleared for the listeners in the script and notes.
+Keep the owner's approved story order or queue rule (such as oldest first) across drafts. Freshness alone doesn't move a story ahead. Retrieval dates select the import. For retrospectives, use the show's cadence and age cutoff. Measure age from the original post's publication date or leave it unknown if unverified.
+
+When selection is open, pick a few entries whose results or questions make sense together. Give the strongest story room. Trim tangents before cutting the context that makes a result matter. For a short pilot, one or two well-developed stories can carry five minutes. Use only evidence approved for the editor, and only details cleared for the listeners in the script and notes.
 
 When a bookmark updated an existing document, trace it to the relevant passage and its source. Use only explicitly authorized local episode history to check what listeners have already heard about that document. A different bookmark can lead back to the same story.
 
@@ -33,12 +35,14 @@ When a bookmark updated an existing document, trace it to the relevant passage a
 
 1. For each selected bookmark, recover the original post, its primary source and the specific passage, result or demonstration that supports the story. Use an author follow-up, a linked post or a verified reply when it changes the interpretation. Qualify or drop a claim whose support you cannot recover. Keep the canonical source URLs beside the working claims. In the listener-facing episode notes, group the direct links that matter under each audio segment: the original post and the specific paper, project, or other primary material discussed.
 2. Open each story with what someone found, built or argued. Explain the mechanism a graduate-educated listener outside the field needs. Give an unfamiliar term a concrete meaning on first use. For a comparison, say what was measured, against what baseline, under which conditions. Keep the limitation that changes what a listener may conclude.
-3. Bring in the owner's work or another relevant post after the source has had its say. Attribute a documented project or reply, and phrase a possible application as a question or proposal. Cut a connection that adds only biography. Read the draft aloud for pacing, spoken numbers, pronunciation and transitions.
+3. Bring in the owner's work or another relevant post after the source has had its say. Attribute a documented project or reply, and phrase a possible application as a question or proposal. Say what the host might try without assigning the experiment to listeners. Give any approved invitation to contribute only once. Cut a connection that adds only biography. Read the draft aloud for pacing, spoken numbers, pronunciation and transitions.
 4. When a story continues an earlier question, verify where it stood against the earlier cut locally and verify what changed against the current sources. Write a brief callback in fresh words from audience-cleared evidence. Make the story understandable on its own and link the earlier episode in the notes if the owner has approved that link for these listeners. With missing or inconclusive history, rely on the current story and omit the unverified callback.
 
 ## Give the show a recognizable opening and close
 
-Lead with a result, scene or question that belongs to today's stories. A brief acknowledgment that the curator bookmarked the stories can earn its place when it helps explain their selection. A familiar sign-off, music cue, credit or disclosure can recur naturally. When history is available, compare the proposed hook and close with recent cuts locally before the editor handoff. Change a reused setup when the new story offers a better opening. Skip rotation schedules and similarity scores.
+Lead with a result, scene or question that belongs to today's stories. If the hook points to a later story, say so before changing subjects. Make the payoff audible, for example by echoing a key phrase from the hook when the answer arrives.
+
+A brief acknowledgment that the curator bookmarked the stories can earn its place when it helps explain their selection. A familiar sign-off, music cue, credit or disclosure can recur naturally. When history is available, compare the proposed hook and close with recent cuts locally before the editor handoff. Change a reused setup when the new story offers a better opening. Skip rotation schedules and similarity scores.
 
 For a named show, identify the show and credited person or team near the opening. Use only the supplied, audience-approved on-air names and roles. Give accurate hosting, curation, production and narration credits. Make any applicable synthetic-voice disclosure where listeners can hear it.
 
@@ -58,8 +62,12 @@ Render speech locally. Choose the exact voice and model for this device and inte
 
 Decode the audition before rendering the full script and the exported MP3 before delivery. Some local synthesizers exit successfully with an empty track. Check for audio frames, plausible duration and a signal in the spoken sections. Retry the affected render if any check fails.
 
-Compare **the final mix** with the edited script. Play the whole short pilot at normal speed. Listen for a missing or repeated line, changed number or caveat, mispronounced name, distracting delivery, and speech masked by music. Check tone against the brief. Seek to each proposed time marker in the exported file and record the actual start listeners will hear. Fix the affected segment, remix and recheck the join, duration, subsequent markers and transcript. Meters and automated transcription can locate problems. A listening pass requires someone or a tool that can actually hear the file. An independent screening of the mix is optional.
+Compare **the final mix** with the edited script. Play the whole short pilot at normal speed. Listen for a missing or repeated line, changed number or caveat, mispronounced name, distracting delivery, and speech masked by music. Check tone against the brief. Seek to each proposed time marker in the exported file and record the actual start listeners will hear. An independent screening of the mix is optional.
 
-Deliver the playable file or a private link to it, with notes and source links. If listening is unavailable, hand back the playable **review copy** with the outstanding check. If synthesis fails, report the render failure and keep the edited script ready to retry. Mark a release ready only after the final audio and accompanying material pass their checks.
+Collect the requested feedback on one cut before rendering again. Preserve approved takes and retake only affected clips where practical. Listen to each replacement in the export, including both joins and any overlapping cue. Recheck duration, subsequent markers and transcript.
+
+Meters and automated transcripts can miss mispronunciations and clipped joins. Report those checks separately from what a person or audio-capable tool actually heard. Identify who listened and whether they heard the whole cut or spot-checked specific passages.
+
+Deliver the requested cut as a playable file or private link, with notes and source links. For private review, include timestamps verified against that exact export. If listening is incomplete, label the file a **review copy** and say what remains unheard. If synthesis fails, report the render failure and keep the edited script ready to retry. Mark a release ready only after the final audio and accompanying material pass their checks.
 
 Keep the exact reviewed narration used for the delivered cut and its final listener notes in the authorized local episode folder. With archive writes enabled, snapshot an approved or delivered cut and update its one history entry using the [episode history layout](references/episode-history.md).

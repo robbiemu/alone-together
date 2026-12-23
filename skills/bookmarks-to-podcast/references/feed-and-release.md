@@ -7,9 +7,17 @@
 3. Stage RSS 2.0 with the show's title, description, language, author, category, explicit flag, link and cover. Include episode title, description, date with timezone, measured duration, and a persistent GUID. Use one distinct HTTPS enclosure per episode with the final file's exact byte length and correct media type (MP3 is `audio/mpeg`). Preserve GUIDs across rebuilds, moves and re-renders. Use versioned asset names for replacements so cached files can be distinguished. Parse the XML, resolve its asset references against the staged files, and compare lengths, types and art dimensions before upload. If a destination is undecided, use reserved `.invalid` URLs and label the package a local draft. Replace and revalidate them before serving. [Apple RSS requirements](https://podcasters.apple.com/support/823-podcast-requirements)
 4. Check voice, music, source permissions and applicable synthetic narration disclosures against the intended route. For an unlisted Apple feed set `<itunes:block>yes</itunes:block>` to signal catalog exclusion. Enforce access at the host. Treat the entire bearer URL as a secret, including URLs for assets that contain it. Keep it out of public notes, repo files, screenshots, logs and validators that receive the URL. Use a private route for the listener's copy. [Apple content guidelines](https://podcasters.apple.com/support/891-content-and-subscription-guidelines)
 
+## When a highlight is requested
+
+Cut a self-contained passage from the approved master, keeping any caveat that changes its meaning. Record the time range on that cut. Supply a transcript or captions and a descriptive link to the episode. Verify the destination and any start time as the intended listener. Share only with approval for the clip and its audience.
+
 ## On an authorized release
 
-Tie approval to the reviewed cut, audience, feed and signed-in hosting account. Resolve any unapproved changes to billing, plan, DNS or access before making them. Stage assets first, verify them, then switch the feed last or release atomically. If an upload or check fails, preserve the last working feed. On retry, inspect what already exists and reuse the episode GUID.
+Tie approval to the reviewed cut, audience, feed and signed-in hosting account. For scheduled releases, include the exact date, time and time zone in that approval. Resolve any unapproved changes to billing, plan, DNS or access before making them.
+
+Stage and verify assets privately. Until release, check that only authorized reviewers can open the draft feed, pages and media, even by direct URL. A future RSS date alone cannot prevent early access. Stage locally if the host cannot restrict access.
+
+At the approved time, make the verified assets available to the intended audience and switch the feed last, or release atomically. If an upload or check fails, preserve the last working feed. On retry, inspect what already exists and reuse the episode GUID.
 
 | Check | Evidence to collect privately |
 | --- | --- |
